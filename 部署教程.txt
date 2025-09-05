@@ -1,0 +1,6 @@
+部署教程
+1、使用Navicat或者其它工具，在mysql中创建对应名称的数据库，并执行项目的sql文件
+2、使用IDEA/Eclipse导入项目，若为maven项目请选择maven，等待依赖下载完成
+3、修改application.yml里面的数据库配置,src/main/java/com/SpringbootSchemaApplication.java启动后端项目
+4、vscode或idea打开src/main/resources/admin/admin项目
+5、在编译器中打开terminal，执行npm install 依赖下载完成后执行 npm run serve,执行成功后会显示后台访问地址
